@@ -1,0 +1,11 @@
+- Add a new word "undo" to the words file.
+  - Unused KQ1 word ID: w252.
+- Add a new controller for the undo action.
+  - Unused KQ1 controller ID: c20.
+- Add a key binding that invokes this controller for key combination Ctrl-Z.
+- Add a menu item that invokes the controller also.
+- When the controller is invoked or "undo" is entered, set a flag.
+  - Unused KQ1 flag ID: f99.
+- Any code that handles the undo should check for the flag and if it handles it, resets the flag.
+- Provide a default response if no other code handles the undo that prints a message explaining that the undo failed.
+
