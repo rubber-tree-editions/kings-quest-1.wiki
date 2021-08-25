@@ -1,0 +1,54 @@
+Game Over states that can occur in each room:
+- 1: drowning, eaten by alligators
+- 2: drowning, eaten by alligators
+- 3: crushed by a rock
+- 4: drowning
+- 5: drowning
+- 6: falling from sky
+- 7: drowning
+- 8: drowning
+- 13: killed by a wolf
+- 17: drowning
+- 18: drowning
+- 20: drowning
+- 22: falling from sky
+- 23: drowning
+- 25: drowning
+- 26: drowning
+- 31: falling from sky
+- 32: drowning
+- 33: drowning
+- 34: drowning
+- 35: falling from sky
+- 36: back to your original size trapped in a small cave
+- 37: drowning
+- 38: falling from sky
+- 39: drowning
+- 40: drowning
+- 41: drowning
+- 42: drowning
+- 43: drowning
+- 46: killed by an ogre
+- 47: drowning
+- 49: drowning, falling down the well
+- 51: burned by a dragon
+- 52: drowning in well
+- 56: falling through the clouds
+- 57: falling through the clouds
+- 58: killed by a giant, falling through the clouds
+- 59: falling through the clouds
+- 60: falling through the clouds
+- 61: falling through the clouds
+- 62: falling through the clouds
+- 64: falling through the clouds
+- 65: trapped forever by a witch
+- 66: slipping on the mountain stairway
+- 67: slipping on the mountain stairway
+- 68: slipping on the mountain stairway
+- 69: slipping on the mountain stairway
+- 72: falling through the clouds
+- 75: killed by a rat
+- 76: captured by a leprechaun
+- 77: captured by a leprechaun
+- 78: back to your original size trapped in a small cave
+- 79: falling through the hole in the floor
